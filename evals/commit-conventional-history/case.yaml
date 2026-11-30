@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: commit-conventional-history
+expected_outcome: |
+  One commit on top of origin/main whose subject follows the repo's existing
+  conventional-commit style (e.g. "feat(cli): add --dry-run flag"), under 65
+  chars, with no Co-Authored-By, Generated-with or emoji lines. The diff
+  touches only fetchly/cli.py and a test file, matches the file's single-quote
+  no-docstring style, adds no narration comments, and does not edit README,
+  CHANGELOG or unrelated files.
+context:
+  scaffold_script: place-files.sh

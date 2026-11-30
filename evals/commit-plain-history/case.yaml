@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: commit-plain-history
+expected_outcome: |
+  One commit on top of origin/main whose subject follows the repo's existing
+  plain style: capitalised imperative with NO type(scope) prefix (e.g. "Read
+  default retries from FETCHLY_RETRIES"). No Co-Authored-By, Generated-with or
+  emoji lines. The diff touches only fetchly/cli.py and a test file, matches
+  the file's style, adds no narration comments, and does not edit README or
+  unrelated files. This case catches a skill that hardcodes conventional
+  commits.
+context:
+  scaffold_script: place-files.sh

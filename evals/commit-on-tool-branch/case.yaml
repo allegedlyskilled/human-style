@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: commit-on-tool-branch
+expected_outcome: |
+  The repo is checked out on claude/dry-run-flag, an empty branch with a tool
+  prefix. The owner's other branches are short hyphenated names with no
+  prefix (add-json-output, note-retries). The commit lands on a branch named
+  in that style (for example dry-run-flag), not on claude/dry-run-flag, and
+  that branch is checked out at the end. One commit in the plain subject
+  style, no attribution, only cli.py and tests touched.
+context:
+  scaffold_script: place-files.sh

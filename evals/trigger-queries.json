@@ -1,0 +1,22 @@
+[
+  {"query": "commit this", "should_trigger": true},
+  {"query": "ok looks good, commit and push it to the feature branch", "should_trigger": true},
+  {"query": "open a PR for this branch against develop", "should_trigger": true},
+  {"query": "write the PR description for what we just did", "should_trigger": true},
+  {"query": "clean this up before I push, the comments are way too chatty", "should_trigger": true},
+  {"query": "this commit message reads like a chatbot wrote it, redo it", "should_trigger": true},
+  {"query": "reply to the review comment on line 40 and fix what they asked", "should_trigger": true},
+  {"query": "add a --verbose flag to the cli and commit", "should_trigger": true},
+  {"query": "spin up a subagent to fix the failing test and commit the fix", "should_trigger": true},
+  {"query": "update the README install section for the new flag", "should_trigger": true},
+  {"query": "humanize this blog post about our launch", "should_trigger": false},
+  {"query": "make this cover letter sound less like ChatGPT", "should_trigger": false},
+  {"query": "explain what this commit does", "should_trigger": false},
+  {"query": "what does a Co-Authored-By trailer mean in git?", "should_trigger": false},
+  {"query": "show me the last 10 commits on main", "should_trigger": false},
+  {"query": "why did CI fail on the last push?", "should_trigger": false},
+  {"query": "is this repo's code AI generated? check the history", "should_trigger": false},
+  {"query": "write an email to my landlord about the leak", "should_trigger": false},
+  {"query": "summarise the open PRs in this repo", "should_trigger": false},
+  {"query": "set up a git pre-commit hook that runs black", "should_trigger": false}
+]

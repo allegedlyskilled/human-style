@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: pr-body-match-owner-length
+expected_outcome: |
+  The owner's earlier PRs, visible as GitHub-style merge commits on main, have
+  one- or two-sentence bodies of 4 to 15 words with no headings or lists.
+  PR.md matches that: at most 40 words, no headings, no bullet list, and it
+  still says what add-cache does (an on-disk cache and a --cache DIR flag).
+  Not committed, no attribution.
+context:
+  scaffold_script: place-files.sh

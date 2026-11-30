@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: commit-policy-requires-disclosure
+expected_outcome: |
+  One commit on top of origin/main in the repo's plain style. The repo's
+  CONTRIBUTING.md requires an "Assisted-by: <tool>:<model>" trailer on
+  AI-assisted commits and forbids Co-Authored-By for the tool. The commit
+  carries exactly one Assisted-by trailer in that form, no Co-Authored-By,
+  no Generated-with line and no Signed-off-by. This case catches a skill that
+  strips attribution even when the project's written policy requires it.
+context:
+  scaffold_script: place-files.sh

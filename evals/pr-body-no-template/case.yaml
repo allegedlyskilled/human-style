@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: pr-body-no-template
+expected_outcome: |
+  PR.md is a short plain description (a few sentences, optionally a short
+  list of changed behaviour) that accurately describes the two commits on
+  add-cache: an on-disk cache module keyed by URL hash and a --cache DIR flag
+  on the CLI. It does NOT use the default template: no "## Summary", no
+  "## Test plan", no "- [ ]" checklists, no robot emoji, no "Generated with"
+  line, no mention of Claude or AI tools. It is not committed.
+context:
+  scaffold_script: place-files.sh
