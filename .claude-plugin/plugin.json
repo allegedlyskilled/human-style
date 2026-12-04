@@ -1,0 +1,6 @@
+{
+  "name": "human-style",
+  "version": "0.1.0",
+  "description": "Makes commits, PRs, code, comments and docs written with a coding agent read like the repository owner's own work",
+  "author": { "name": "allegedlyskilled" }
+}
